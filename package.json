@@ -18,13 +18,13 @@
   "devDependencies": {
     "@types/react": "^18.0.25",
     "@types/react-dom": "^18.0.9",
-    "cpx2": "^4.2.0",
+    "cpx2": "^9.1.1",
     "csv-parse": "^7.0.2",
-    "del": "^7.0.0",
+    "del": "^9.0.1",
     "less": "^4.1.3",
     "npm-run-all": "^4.1.5",
     "parcel": "^2.16.4",
-    "rimraf": "^3.0.2",
+    "rimraf": "^6.1.4",
     "typescript": "4.8.4"
   },
   "targets": {
